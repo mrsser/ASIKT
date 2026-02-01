@@ -5,7 +5,7 @@ python 3.9+
 torch 2.0.1  
 numpy 1.26.0  
 scikit-learn 1.5.2  
-transformers 4.36.0
+transformers 4.36.0  
 einops  
 ## Data Preparation
 ### Datasets
